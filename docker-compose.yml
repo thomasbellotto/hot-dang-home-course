@@ -30,6 +30,7 @@ services:
     volumes:
       - ./wp-content:/var/www/html/wp-content:delegated
       - ./wp-config-docker-compose.php:/var/www/html/wp-config.php
+      - ./uploads.ini:/usr/local/etc/php/conf.d/uploads.ini
 
 volumes:
   container-volume: {}
